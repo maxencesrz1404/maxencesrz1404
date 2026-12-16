@@ -27,4 +27,4 @@
 ### Contact
 
 Une idée de stage ou de projet ? Écris-moi :  
-[E-mail](mailto:TON_EMAIL) · [LinkedIn](TON_LIEN_LINKEDIN)
+[E-mail](mailto:maxence.sarrazin@epitech.eu) · [LinkedIn](www.linkedin.com/in/maxence-sarrazin)
