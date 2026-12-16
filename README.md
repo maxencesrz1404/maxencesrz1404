@@ -1,4 +1,4 @@
-# Maxence
+# Maxence SARRAZIN
 
 Étudiant en première année du Programme Grande École à **Epitech Rennes**.  
 **Je recherche un stage pour ma deuxième année.**
